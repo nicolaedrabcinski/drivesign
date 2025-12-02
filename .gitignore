@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Datasets (слишком большие)
+input/TrainIJCNN2013/
+input/TestIJCNN2013Download/
+input/train_images/*.ppm
+input/valid_images/*.ppm
+input/inference_data/
+
+# Trained models (большие файлы)
+outputs/**/*.pth
+outputs/**/*.pt
+*.pth
+*.pt
+
+# Logs
+*.log
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
